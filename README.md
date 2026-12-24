@@ -8,7 +8,7 @@ A hands-on healthcare networking lab demonstrating VLAN segmentation, Router-on-
 Hospitals and clinics must protect patient data (PHIPA) and prevent lateral movement from untrusted devices. Without segmentation, a compromised guest laptop or medical IoT device can reach pharmacy dispensing or clinical workstations.
 
 ## Network Topology
-![Hospital Network Topology]
+![Hospital Network Topology] (screenshots/topology.png)
 
 ## VLAN & IP Addressing Plan
 
